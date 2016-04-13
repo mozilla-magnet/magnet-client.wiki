@@ -1,0 +1,14 @@
+- Bus Stop
+- Tube map
+- Movie trailer
+- Venue calendar
+- Promo coupons
+- Native app promotion
+- Social media promotion
+- Drive through ordering
+- Mini games
+- Incentivise return/loyalty
+- Advertise wifi credentials
+- Buy tickets quickly
+- Currently playing track
+- Ordering to drinks to your seat in a stadium
