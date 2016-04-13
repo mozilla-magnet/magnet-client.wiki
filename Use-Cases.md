@@ -11,4 +11,4 @@
 - Advertise wifi credentials
 - Buy tickets quickly
 - Currently playing track
-- Ordering to drinks to your seat in a stadium
+- Ordering drinks to your seat in a stadium
