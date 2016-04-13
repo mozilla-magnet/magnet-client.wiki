@@ -6,7 +6,7 @@
 - Native app promotion
 - Social media promotion
 - Drive through ordering
-- Mini games
+- Mini promotional games
 - Incentivise return/loyalty
 - Advertise wifi credentials
 - Buy tickets quickly
