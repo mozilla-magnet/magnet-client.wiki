@@ -12,3 +12,7 @@
 - Buy tickets quickly
 - Currently playing track
 - Ordering drinks to your seat in a stadium
+- Conference
+  - Schedule
+  - Venue map
+  - Announcements
